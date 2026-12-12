@@ -19,7 +19,7 @@ fft = ["dep:rustdct"]
 text = ["dep:ab_glyph"]
 
 [dependencies]
-ab_glyph = { version = "=0.2.32", default-features = false, features = ["std"], optional = true}
+ab_glyph = { version = "=0.2.33", default-features = false, features = ["std"], optional = true}
 approx = { version = "=0.7.0", default-features = false }
 image = { version = "=0.25.10", default-features = false }
 itertools = { version = "=0.15.0", default-features = false, features = [
